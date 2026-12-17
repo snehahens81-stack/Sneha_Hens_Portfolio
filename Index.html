@@ -1,0 +1,1456 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sneha Hens | CA Finalist • Audit, Tax &amp; Finance Automation — CA Futurum</title>
+  <style>
+    :root {
+      --bg-obsidian: #0A0E14;
+      --bg-surface: #111722;
+      --bg-card: #151D2B;
+      --bg-card-hover: #1A2436;
+      --teal: #00A896;
+      --teal-soft: rgba(0, 168, 150, 0.14);
+      --gold: #D4AF37;
+      --gold-soft: rgba(212, 175, 55, 0.14);
+      --text-main: #F3F6FA;
+      --text-muted: #B2BDCE;
+      --border-subtle: rgba(212, 175, 55, 0.24);
+      --border-teal: rgba(0, 168, 150, 0.35);
+      --font-serif: "Times New Roman", Times, Georgia, serif;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background-color: var(--bg-obsidian);
+      background-image:
+        linear-gradient(to right, rgba(0, 168, 150, 0.05) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(212, 175, 55, 0.05) 1px, transparent 1px);
+      background-size: 36px 36px;
+      color: var(--text-main);
+      font-family: var(--font-serif);
+      font-weight: 700;
+      line-height: 1.55;
+      overflow-x: hidden;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1220px;
+      margin: 0 auto;
+      padding: 0 22px;
+    }
+
+    /* Top Navigation */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(10, 14, 20, 0.94);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 14px 0;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 1.25rem;
+      letter-spacing: 0.6px;
+      color: var(--gold);
+    }
+
+    .brand-mark {
+      width: 34px;
+      height: 34px;
+      border: 1.5px solid var(--gold);
+      border-radius: 6px;
+      display: grid;
+      place-items: center;
+      background: var(--gold-soft);
+      color: var(--teal);
+      font-size: 0.95rem;
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      flex-wrap: wrap;
+      font-size: 0.98rem;
+    }
+
+    nav a {
+      color: var(--text-main);
+      padding: 5px 8px;
+      border-bottom: 2px solid transparent;
+      transition: 0.2s ease;
+    }
+
+    nav a:hover {
+      color: var(--gold);
+      border-bottom-color: var(--gold);
+    }
+
+    /* Hero Section */
+    .hero {
+      padding: 56px 0 36px;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: var(--teal-soft);
+      border: 1px solid var(--border-teal);
+      color: #5CF2E2;
+      font-size: 0.92rem;
+      margin-bottom: 16px;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.1rem, 4.4vw, 3.35rem);
+      line-height: 1.16;
+      color: var(--text-main);
+      margin-bottom: 14px;
+    }
+
+    .hero h1 span.gold {
+      color: var(--gold);
+    }
+
+    .hero h1 span.teal {
+      color: var(--teal);
+    }
+
+    .hero-quote {
+      font-size: 1.15rem;
+      color: var(--gold);
+      border-left: 3px solid var(--gold);
+      padding-left: 14px;
+      margin-bottom: 16px;
+      max-width: 920px;
+    }
+
+    .hero-sub {
+      color: var(--text-muted);
+      font-size: 1.05rem;
+      max-width: 920px;
+      margin-bottom: 24px;
+    }
+
+    .btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 28px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 11px 18px;
+      border-radius: 6px;
+      font-family: var(--font-serif);
+      font-weight: 700;
+      font-size: 0.98rem;
+      cursor: pointer;
+      transition: transform 0.15s ease, background 0.2s ease, border-color 0.2s ease;
+      border: 1px solid transparent;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+    }
+
+    .btn-gold {
+      background: var(--gold);
+      color: #0A0E14;
+      border-color: var(--gold);
+    }
+
+    .btn-teal {
+      background: var(--teal-soft);
+      color: #6AF7E8;
+      border-color: var(--teal);
+    }
+
+    .btn-ghost {
+      background: var(--bg-card);
+      color: var(--text-main);
+      border-color: var(--border-subtle);
+    }
+
+    /* Impact Strip */
+    .impact-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 14px;
+      margin-top: 10px;
+    }
+
+    .impact-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-top: 3px solid var(--gold);
+      border-radius: 8px;
+      padding: 16px;
+    }
+
+    .impact-card:nth-child(even) {
+      border-top-color: var(--teal);
+    }
+
+    .impact-num {
+      font-size: 1.55rem;
+      color: var(--gold);
+      margin-bottom: 4px;
+    }
+
+    .impact-card:nth-child(even) .impact-num {
+      color: #4CEAD9;
+    }
+
+    .impact-label {
+      font-size: 0.95rem;
+      color: var(--text-muted);
+    }
+
+    /* Section Headings */
+    section {
+      padding: 48px 0;
+    }
+
+    .section-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 24px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .section-title {
+      font-size: clamp(1.55rem, 2.7vw, 2.15rem);
+      color: var(--gold);
+    }
+
+    .section-subtitle {
+      color: var(--text-muted);
+      font-size: 0.98rem;
+    }
+
+    /* Experience Section */
+    .exp-box {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-left: 4px solid var(--gold);
+      border-radius: 10px;
+      padding: 24px;
+    }
+
+    .exp-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 16px;
+      padding-bottom: 14px;
+      border-bottom: 1px dashed rgba(212, 175, 55, 0.25);
+    }
+
+    .exp-firm {
+      font-size: 1.45rem;
+      color: var(--gold);
+    }
+
+    .exp-role {
+      font-size: 1.05rem;
+      color: #5CF2E2;
+      margin-top: 2px;
+    }
+
+    .exp-meta {
+      text-align: right;
+      color: var(--text-muted);
+      font-size: 0.96rem;
+    }
+
+    .exp-banner {
+      background: var(--teal-soft);
+      border: 1px solid var(--border-teal);
+      border-radius: 8px;
+      padding: 14px 16px;
+      margin-bottom: 18px;
+      color: var(--text-main);
+      font-size: 1.02rem;
+    }
+
+    .exp-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+      margin-bottom: 16px;
+    }
+
+    .exp-pillar {
+      background: var(--bg-surface);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 8px;
+      padding: 16px;
+    }
+
+    .exp-pillar h3 {
+      color: var(--gold);
+      font-size: 1.1rem;
+      margin-bottom: 10px;
+    }
+
+    .exp-pillar ul {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      color: var(--text-muted);
+      font-size: 0.96rem;
+    }
+
+    .exp-pillar li::before {
+      content: "▸ ";
+      color: var(--teal);
+    }
+
+    .exp-footer-note {
+      color: var(--gold);
+      font-size: 1rem;
+      padding-top: 8px;
+    }
+
+    /* Education Section */
+    .edu-timeline {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+    }
+
+    .edu-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 10px;
+      padding: 18px;
+      position: relative;
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+
+    .edu-card:hover {
+      transform: translateY(-3px);
+      border-color: var(--gold);
+    }
+
+    .edu-tag {
+      display: inline-block;
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-size: 0.84rem;
+      background: var(--gold-soft);
+      color: var(--gold);
+      border: 1px solid var(--border-subtle);
+      margin-bottom: 10px;
+    }
+
+    .edu-card:nth-child(even) .edu-tag {
+      background: var(--teal-soft);
+      color: #5CF2E2;
+      border-color: var(--border-teal);
+    }
+
+    .edu-degree {
+      font-size: 1.18rem;
+      color: var(--text-main);
+      margin-bottom: 6px;
+    }
+
+    .edu-score {
+      font-size: 1.05rem;
+      color: var(--gold);
+      margin-bottom: 8px;
+    }
+
+    .edu-desc {
+      font-size: 0.94rem;
+      color: var(--text-muted);
+    }
+
+    /* Filter Bar & Automations */
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 22px;
+    }
+
+    .filter-btn {
+      padding: 8px 16px;
+      border-radius: 999px;
+      background: var(--bg-card);
+      color: var(--text-main);
+      border: 1px solid var(--border-subtle);
+      font-family: var(--font-serif);
+      font-weight: 700;
+      font-size: 0.94rem;
+      cursor: pointer;
+      transition: 0.2s ease;
+    }
+
+    .filter-btn.active,
+    .filter-btn:hover {
+      background: var(--gold);
+      color: #0A0E14;
+      border-color: var(--gold);
+    }
+
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+      gap: 20px;
+    }
+
+    .project-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 10px;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+
+    .project-card:hover {
+      transform: translateY(-3px);
+      border-color: var(--teal);
+    }
+
+    .project-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 10px;
+    }
+
+    .project-title {
+      font-size: 1.22rem;
+      color: var(--gold);
+    }
+
+    .project-cat {
+      font-size: 0.84rem;
+      padding: 4px 10px;
+      border-radius: 6px;
+      background: var(--teal-soft);
+      color: #5CF2E2;
+      border: 1px solid var(--border-teal);
+      white-space: nowrap;
+    }
+
+    .stage-block {
+      background: var(--bg-surface);
+      border-radius: 8px;
+      padding: 12px 14px;
+      border-left: 3px solid var(--teal);
+    }
+
+    .stage-block.tool-block {
+      border-left-color: var(--gold);
+    }
+
+    .stage-label {
+      font-size: 0.88rem;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      color: #5CF2E2;
+      margin-bottom: 4px;
+    }
+
+    .stage-block.tool-block .stage-label {
+      color: var(--gold);
+    }
+
+    .stage-text {
+      font-size: 0.96rem;
+      color: var(--text-muted);
+    }
+
+    .visual-box {
+      border-radius: 8px;
+      overflow: hidden;
+      border: 1px solid rgba(212, 175, 55, 0.3);
+      background: #0D131D;
+    }
+
+    .visual-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 8px 12px;
+      background: rgba(0, 168, 150, 0.12);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      font-size: 0.88rem;
+      color: var(--gold);
+    }
+
+    .visual-preview {
+      padding: 14px;
+      display: grid;
+      gap: 10px;
+    }
+
+    .mini-kpis {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 8px;
+    }
+
+    .mini-kpi {
+      background: var(--bg-card);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 6px;
+      padding: 8px 10px;
+    }
+
+    .mini-kpi span {
+      display: block;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    .mini-kpi strong {
+      font-size: 1rem;
+      color: #5CF2E2;
+    }
+
+    .mini-kpi:nth-child(even) strong {
+      color: var(--gold);
+    }
+
+    .visual-note {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      border-top: 1px dashed rgba(255, 255, 255, 0.12);
+      padding-top: 8px;
+    }
+
+    /* Moving Certificate & Badge Gallery */
+    .gallery-controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+
+    .marquee-wrap {
+      position: relative;
+      overflow: hidden;
+      border: 1px solid var(--border-subtle);
+      border-radius: 12px;
+      background: rgba(17, 23, 34, 0.85);
+      padding: 20px 0;
+    }
+
+    .marquee-track {
+      display: flex;
+      gap: 18px;
+      width: max-content;
+      animation: scrollGallery var(--scroll-speed, 46s) linear infinite;
+      padding-left: 18px;
+    }
+
+    .marquee-wrap:hover .marquee-track,
+    .marquee-track.paused {
+      animation-play-state: paused;
+    }
+
+    @keyframes scrollGallery {
+      0% {
+        transform: translateX(0);
+      }
+      100% {
+        transform: translateX(-50%);
+      }
+    }
+
+    .cred-card {
+      width: 310px;
+      flex-shrink: 0;
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 10px;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .cred-card.pinned-first {
+      border-color: var(--gold);
+      box-shadow: 0 0 0 1px rgba(212, 175, 55, 0.35);
+    }
+
+    .cred-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .cred-type {
+      font-size: 0.8rem;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: var(--gold-soft);
+      color: var(--gold);
+      border: 1px solid var(--border-subtle);
+    }
+
+    .cred-card.badge-item .cred-type {
+      background: var(--teal-soft);
+      color: #5CF2E2;
+      border-color: var(--border-teal);
+    }
+
+    .cred-order {
+      font-size: 0.84rem;
+      color: var(--text-muted);
+    }
+
+    .cred-title {
+      font-size: 1.12rem;
+      color: var(--text-main);
+    }
+
+    .cred-issuer {
+      font-size: 0.95rem;
+      color: var(--gold);
+    }
+
+    .cred-meta {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+
+    .cred-link {
+      display: inline-block;
+      margin-top: 4px;
+      font-size: 0.9rem;
+      color: #5CF2E2;
+      text-decoration: underline;
+    }
+
+    /* Contact / Footer */
+    footer {
+      border-top: 1px solid var(--border-subtle);
+      background: #070A0F;
+      padding: 36px 0 44px;
+      margin-top: 20px;
+    }
+
+    .footer-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      font-size: 0.96rem;
+    }
+
+    .footer-links a {
+      color: var(--gold);
+    }
+
+    .footer-links a:hover {
+      color: #5CF2E2;
+    }
+
+    @media (max-width: 640px) {
+      .exp-meta {
+        text-align: left;
+      }
+      .cred-card {
+        width: 275px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <span class="brand-mark">CF</span>
+        <span>CA FUTURUM • SNEHA HENS</span>
+      </a>
+      <nav>
+        <a href="#experience">Experience</a>
+        <a href="#education">Education</a>
+        <a href="#automations">Automations</a>
+        <a href="#credentials">Credentials</a>
+        <a href="#contact">Connect</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero & Impact Strip -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-badge">
+          <span>CA Final (Nov'26 — Awaiting Results)</span>
+          <span>•</span>
+          <span>Statutory Audit • Tax • Finance Automation</span>
+        </div>
+
+        <h1>
+          Sneha Hens — <span class="gold">Chartered Accountancy</span> &amp;
+          <span class="teal">Finance Automation</span>
+        </h1>
+
+        <p class="hero-quote">
+          "Where financial discipline meets modern automation. From consistent academic rankings to
+          leading statutory audits and building zero-touch compliance tools—every milestone is built
+          on clarity, precision, and daily execution."
+        </p>
+
+        <p class="hero-sub">
+          CA Finalist (appeared Nov'26, awaiting results) with completed articleship at Joneja &amp;
+          Co, Chartered Accountants. Experienced across large statutory audits, independent MNC stock
+          audits, Income Tax, Form 3CD, TDS, ROC/MCA compliance, and custom Excel VBA, Google Apps
+          Script, and Python financial workflows.
+        </p>
+
+        <div class="btn-row">
+          <a class="btn btn-gold" href="https://www.linkedin.com" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn btn-teal" href="#automations">Explore 7 Automations</a>
+          <a class="btn btn-ghost" href="https://github.com" target="_blank" rel="noopener">GitHub</a>
+          <a class="btn btn-ghost" href="mailto:snehahens81@gmail.com">snehahens81@gmail.com</a>
+          <!-- Replace href="resume.pdf" once your resume PDF is uploaded to your repository -->
+          <a class="btn btn-ghost" href="resume.pdf" download>Download Resume (PDF)</a>
+        </div>
+
+        <div class="impact-grid">
+          <div class="impact-card">
+            <div class="impact-num">₹800–1,000 Cr</div>
+            <div class="impact-label">Statutory Audits Independently Handled</div>
+          </div>
+          <div class="impact-card">
+            <div class="impact-num">MNC Stock Audits</div>
+            <div class="impact-label">Independently Executed Inventory Verification</div>
+          </div>
+          <div class="impact-card">
+            <div class="impact-num">5 Exemptions</div>
+            <div class="impact-label">CA Inter Both Groups in First Attempt</div>
+          </div>
+          <div class="impact-card">
+            <div class="impact-num">97% / 96%</div>
+            <div class="impact-label">Class X District Ranker • Class XII City Ranker</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Articleship Experience -->
+    <section id="experience">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title">Articleship Experience</h2>
+          <span class="section-subtitle">Practical Execution at Scale</span>
+        </div>
+
+        <div class="exp-box">
+          <div class="exp-top">
+            <div>
+              <div class="exp-firm">JONEJA &amp; CO, Chartered Accountants</div>
+              <div class="exp-role">Article Assistant • Audit • Tax • ROC • MCA • TDS • Form 3CD</div>
+            </div>
+            <div class="exp-meta">
+              <div>01 Feb 2024 – 28 Feb 2026 (2 yrs 1 mo)</div>
+              <div>Faridabad, Haryana, India • Full-time • On-site</div>
+            </div>
+          </div>
+
+          <div class="exp-banner">
+            Two years of intensive articleship where accounting went far beyond textbooks—independently
+            handling statutory audits of ₹800–1,000 crore companies, independently executing stock
+            audits for MNCs, and delivering high-stakes tax and regulatory compliance under tight
+            deadlines.
+          </div>
+
+          <div class="exp-grid">
+            <div class="exp-pillar">
+              <h3>Audit &amp; Assurance</h3>
+              <ul>
+                <li>Independently conducted statutory audits for ₹800–1,000 crore companies with clear audit documentation.</li>
+                <li>Independently handled stock audits of MNCs with disciplined floor-to-book and book-to-floor verification.</li>
+                <li>Assisted in preparation and finalization of Financial Statements as per Schedule III of the Companies Act.</li>
+              </ul>
+            </div>
+
+            <div class="exp-pillar">
+              <h3>Taxation &amp; Form 3CD</h3>
+              <ul>
+                <li>Prepared and reviewed Income Tax Returns for Individuals, Firms, and Corporates.</li>
+                <li>Contributed to Tax Audits including end-to-end preparation and verification of Form 3CD.</li>
+                <li>Independently handled TDS Return filings with strict accuracy and timely compliance.</li>
+              </ul>
+            </div>
+
+            <div class="exp-pillar">
+              <h3>ROC &amp; MCA Compliance</h3>
+              <ul>
+                <li>Managed MCA filings and statutory documentation across entities.</li>
+                <li>Maintained regulatory compliance within prescribed statutory timelines without lapses.</li>
+                <li>Paired audit and compliance rigor with custom automation to cut repetitive manual effort.</li>
+              </ul>
+            </div>
+          </div>
+
+          <p class="exp-footer-note">
+            Every audit observation, tax reconciliation, and statutory filing shaped how I analyze
+            risk, verify numbers, and build practical finance solutions.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education & Academic Distinctions -->
+    <section id="education">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title">Education &amp; Academic Distinctions</h2>
+          <span class="section-subtitle">Consistent Rank-Level Discipline from School to CA Final</span>
+        </div>
+
+        <div class="edu-timeline">
+          <div class="edu-card">
+            <span class="edu-tag">Nov'26 • Awaiting Results</span>
+            <div class="edu-degree">CA Final</div>
+            <div class="edu-score">Appeared (Nov'26)</div>
+            <p class="edu-desc">Completed articleship at Joneja &amp; Co with focus on Statutory Audit, Taxation, and Finance Automation.</p>
+          </div>
+
+          <div class="edu-card">
+            <span class="edu-tag">First Attempt</span>
+            <div class="edu-degree">CA Intermediate</div>
+            <div class="edu-score">Both Groups • 5 Exemptions</div>
+            <p class="edu-desc">Cleared both groups in the very first attempt with subject exemptions across five papers.</p>
+          </div>
+
+          <div class="edu-card">
+            <span class="edu-tag">Distinction</span>
+            <div class="edu-degree">CA Foundation</div>
+            <div class="edu-score">Cleared with Distinction</div>
+            <p class="edu-desc">Built a strong base in Accounting, Mercantile Law, Quantitative Aptitude, and Economics.</p>
+          </div>
+
+          <div class="edu-card">
+            <span class="edu-tag">City Ranker</span>
+            <div class="edu-degree">Class XII (Senior Secondary)</div>
+            <div class="edu-score">96%</div>
+            <p class="edu-desc">Achieved 96% and City Rank, combining analytical consistency with exam execution.</p>
+          </div>
+
+          <div class="edu-card">
+            <span class="edu-tag">District Ranker</span>
+            <div class="edu-degree">Class X (Secondary)</div>
+            <div class="edu-score">97%</div>
+            <p class="edu-desc">Scored 97% as District Ranker, setting an early standard for structured preparation.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Automations Showcase -->
+    <section id="automations">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title">Finance &amp; Audit Automations (7 Core Tools)</h2>
+          <span class="section-subtitle">Structured by The Problem • AI or Tool Used • The Visual</span>
+        </div>
+
+        <div class="filter-bar" role="tablist" aria-label="Filter automations by category">
+          <button class="filter-btn active" data-filter="all">All (7)</button>
+          <button class="filter-btn" data-filter="finance">Audit / Finance</button>
+          <button class="filter-btn" data-filter="apps-script">Apps Script</button>
+          <button class="filter-btn" data-filter="vba">Excel VBA</button>
+          <button class="filter-btn" data-filter="python">Python</button>
+        </div>
+
+        <div class="projects-grid">
+          <!-- 1. Finsight AI -->
+          <article class="project-card" data-category="finance">
+            <div class="project-top">
+              <h3 class="project-title">1. Finsight AI — Consolidated MIS &amp; Financial Suite</h3>
+              <span class="project-cat">Audit / Finance</span>
+            </div>
+            <div class="stage-block">
+              <div class="stage-label">The Problem</div>
+              <p class="stage-text">
+                Reconciling consolidated statements across multi-year periods—especially where
+                discontinued operations distort headline PAT—takes hours of manual spreadsheet work.
+              </p>
+            </div>
+            <div class="stage-block tool-block">
+              <div class="stage-label">AI or Tool Used</div>
+              <p class="stage-text">
+                AI-assisted financial synthesis paired with structured Excel modeling and an
+                interactive MIS deck tracking YoY growth, liquidity, leverage, and cash flows.
+              </p>
+            </div>
+            <div class="visual-box">
+              <div class="visual-header">
+                <span>The Visual • Consolidated MIS Snapshot (FY 2025–26)</span>
+                <span>₹ Cr</span>
+              </div>
+              <div class="visual-preview">
+                <div class="mini-kpis">
+                  <div class="mini-kpi"><span>Revenue (+10.17% YoY)</span><strong>₹89,913.33 Cr</strong></div>
+                  <div class="mini-kpi"><span>Continuing PAT (+4.90%)</span><strong>₹21,018.15 Cr</strong></div>
+                  <div class="mini-kpi"><span>Operating Cash Flow</span><strong>₹18,464.31 Cr</strong></div>
+                  <div class="mini-kpi"><span>Net Working Capital</span><strong>₹34,021.14 Cr</strong></div>
+                </div>
+                <div class="visual-note">
+                  Drop your local image file (e.g., <code>finsight-ai.png</code>) inside this container when hosting on GitHub Pages.
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 2. FINRISK 360 -->
+          <article class="project-card" data-category="python finance">
+            <div class="project-top">
+              <h3 class="project-title">2. FINRISK 360 — Audit Anomaly &amp; Sampling Engine</h3>
+              <span class="project-cat">Python • Audit / Finance</span>
+            </div>
+            <div class="stage-block">
+              <div class="stage-label">The Problem</div>
+                <p class="stage-text">
+                  Checking high-volume ledgers and invoices manually risks missing duplicate entries,
+                  unusual splits, or high-risk audit samples during tight statutory timelines.
+                </p>
+            </div>
+            <div class="stage-block tool-block">
+              <div class="stage-label">AI or Tool Used</div>
+              <p class="stage-text">
+                Python &amp; AI-assisted risk-scoring rules with Excel/PDF ingestion, direct source-row
+                traceability, and formatted audit export sheets.
+              </p>
+            </div>
+            <div class="visual-box">
+              <div class="visual-header">
+                <span>The Visual • Risk &amp; Exception Triage</span>
+                <span>Row-Linked</span>
+              </div>
+              <div class="visual-preview">
+                <div class="mini-kpis">
+                  <div class="mini-kpi"><span>Anomaly Flags</span><strong>High / Medium Risk</strong></div>
+                  <div class="mini-kpi"><span>Source Traceability</span><strong>Direct Row Link</strong></div>
+                  <div class="mini-kpi"><span>Input Formats</span><strong>Excel &amp; PDF</strong></div>
+                  <div class="mini-kpi"><span>Output</span><strong>Audit-Ready Report</strong></div>
+                </div>
+                <div class="visual-note">
+                  Optional image slot: link <code>finrisk-360.png</code> in your GitHub repo if desired.
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 3. Expense Approval Portal (No custom image as requested) -->
+          <article class="project-card" data-category="apps-script">
+            <div class="project-top">
+              <h3 class="project-title">3. Expense Approval Portal (CA Futurum Ed. 2)</h3>
+              <span class="project-cat">Apps Script</span>
+            </div>
+            <div class="stage-block">
+              <div class="stage-label">The Problem</div>
+              <p class="stage-text">
+                Email-based expense claims cause missing bills, duplicate submissions, delayed manager
+                sign-offs, and unverified reimbursement tracking.
+              </p>
+            </div>
+            <div class="stage-block tool-block">
+              <div class="stage-label">AI or Tool Used</div>
+              <p class="stage-text">
+                Google Apps Script web portal backed by a locked Google Sheet (<code>Expenses</code>),
+                Google Drive (<code>Portal_Receipts</code>), and Gmail approval triggers.
+              </p>
+            </div>
+            <div class="visual-box">
+              <div class="visual-header">
+                <span>The Visual • Workflow Summary (No Custom Image)</span>
+                <span>Zero-Touch</span>
+              </div>
+              <div class="visual-preview">
+                <div class="mini-kpis">
+                  <div class="mini-kpi"><span>Receipt Check</span><strong>Auto-Validated</strong></div>
+                  <div class="mini-kpi"><span>Duplicate / High-Value</span><strong>Auto-Flagged</strong></div>
+                  <div class="mini-kpi"><span>Manager Action</span><strong>One-Click Email</strong></div>
+                  <div class="mini-kpi"><span>Employee Status</span><strong>Instant Notice</strong></div>
+                </div>
+                <div class="visual-note">
+                  Intentionally kept without a custom graphic as requested.
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 4. Tally Bulk Automations -->
+          <article class="project-card" data-category="vba">
+            <div class="project-top">
+              <h3 class="project-title">4. Tally Bulk Ledger &amp; Voucher Automation</h3>
+              <span class="project-cat">Excel VBA</span>
+            </div>
+            <div class="stage-block">
+              <div class="stage-label">The Problem</div>
+              <p class="stage-text">
+                Creating dozens or hundreds of ledgers and accounting entries manually in Tally is
+                slow and prone to spelling, group, or GST/opening-balance typos.
+              </p>
+            </div>
+            <div class="stage-block tool-block">
+              <div class="stage-label">AI or Tool Used</div>
+              <p class="stage-text">
+                Excel VBA macros with structured validation sheets and XML/import formatting for
+                clean, repeatable Tally uploads.
+              </p>
+            </div>
+            <div class="visual-box">
+              <div class="visual-header">
+                <span>The Visual • Batch Validation Pipeline</span>
+                <span>VBA Macro</span>
+              </div>
+              <div class="visual-preview">
+                <div class="mini-kpis">
+                  <div class="mini-kpi"><span>Pre-Upload Check</span><strong>Group &amp; Master</strong></div>
+                  <div class="mini-kpi"><span>Batch Mode</span><strong>Bulk Ready</strong></div>
+                </div>
+                <div class="visual-note">
+                  Drop your local image file (e.g., <code>tally-vba.png</code>) when uploading to GitHub Pages.
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 5. Client Onboarding & Engagement Letter -->
+          <article class="project-card" data-category="apps-script">
+            <div class="project-top">
+              <h3 class="project-title">5. Client Onboarding &amp; Engagement Letter System</h3>
+              <span class="project-cat">Apps Script</span>
+            </div>
+            <div class="stage-block">
+              <div class="stage-label">The Problem</div>
+              <p class="stage-text">
+                Onboarding new clients manually across forms, engagement letter drafting, Drive folders,
+                emails, and kick-off calls creates avoidable delays.
+              </p>
+            </div>
+            <div class="stage-block tool-block">
+              <div class="stage-label">AI or Tool Used</div>
+              <p class="stage-text">
+                Google Forms + Google Sheets + Google Docs templates + Google Drive + Gmail + Google
+                Calendar automated via Google Apps Script.
+              </p>
+            </div>
+            <div class="visual-box">
+              <div class="visual-header">
+                <span>The Visual • End-to-End Onboarding Flow</span>
+                <span>Automated</span>
+              </div>
+              <div class="visual-preview">
+                <div class="mini-kpis">
+                  <div class="mini-kpi"><span>Engagement Letter</span><strong>Auto-Generated</strong></div>
+                  <div class="mini-kpi"><span>Kick-Off Invite</span><strong>Calendar Synced</strong></div>
+                </div>
+                <div class="visual-note">
+                  Drop your local image file (e.g., <code>client-onboarding.png</code>) when uploading to GitHub Pages.
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 6. Scheduled GST & TDS Client Emailer -->
+          <article class="project-card" data-category="apps-script vba">
+            <div class="project-top">
+              <h3 class="project-title">6. Scheduled GST &amp; TDS Client Data Emailer</h3>
+              <span class="project-cat">Apps Script / VBA</span>
+            </div>
+            <div class="stage-block">
+              <div class="stage-label">The Problem</div>
+              <p class="stage-text">
+                Chasing clients every month/quarter for GST and TDS working data by hand leads to
+                missed follow-ups and last-minute compliance rushes.
+              </p>
+            </div>
+            <div class="stage-block tool-block">
+              <div class="stage-label">AI or Tool Used</div>
+              <p class="stage-text">
+                Scheduled triggers, personalized email templates, and structured tracking sheets for
+                recurring GST and TDS follow-ups.
+              </p>
+            </div>
+            <div class="visual-box">
+              <div class="visual-header">
+                <span>The Visual • Compliance Reminder Schedule</span>
+                <span>Recurring</span>
+              </div>
+              <div class="visual-preview">
+                <div class="mini-kpis">
+                  <div class="mini-kpi"><span>GST &amp; TDS Cycles</span><strong>Auto-Dispatched</strong></div>
+                  <div class="mini-kpi"><span>Follow-Up Log</span><strong>Status Tracked</strong></div>
+                </div>
+                <div class="visual-note">
+                  Drop your local image file (e.g., <code>gst-tds-emailer.png</code>) when uploading to GitHub Pages.
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 7. Ind AS FAR & Depreciation Dashboard -->
+          <article class="project-card" data-category="vba finance">
+            <div class="project-top">
+              <h3 class="project-title">7. Ind AS Fixed Asset &amp; Depreciation Register</h3>
+              <span class="project-cat">Excel VBA • Finance</span>
+            </div>
+            <div class="stage-block">
+              <div class="stage-label">The Problem</div>
+              <p class="stage-text">
+                Tracking asset additions, disposals, useful-life depreciation, and tax/accounting
+                differences across large schedules is error-prone in raw sheets.
+              </p>
+            </div>
+            <div class="stage-block tool-block">
+              <div class="stage-label">AI or Tool Used</div>
+              <p class="stage-text">
+                Structured Excel &amp; VBA fixed-asset schedules reconciling asset blocks, depreciation
+                computations, and audit summary views.
+              </p>
+            </div>
+            <div class="visual-box">
+              <div class="visual-header">
+                <span>The Visual • FAR &amp; Depreciation Schedule</span>
+                <span>Audit-Ready</span>
+              </div>
+              <div class="visual-preview">
+                <div class="mini-kpis">
+                  <div class="mini-kpi"><span>Asset Movement</span><strong>Additions &amp; WDV</strong></div>
+                  <div class="mini-kpi"><span>Reconciliation</span><strong>Variance Checked</strong></div>
+                </div>
+                <div class="visual-note">
+                  Drop your local image file (e.g., <code>far-dashboard.png</code>) when uploading to GitHub Pages.
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Moving Certificate & Badge Gallery -->
+    <section id="credentials">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title">Certificates &amp; Credentials Gallery</h2>
+          <span class="section-subtitle">CA Monk First • Custom Badges • ICAI Trainings at End</span>
+        </div>
+
+        <div class="gallery-controls">
+          <button class="btn btn-teal" id="toggleMarqueeBtn" type="button">Pause Gallery</button>
+          <button class="btn btn-ghost" id="speedBtn" type="button">Speed: Normal</button>
+        </div>
+
+        <div class="marquee-wrap">
+          <div class="marquee-track" id="marqueeTrack">
+            <!-- Set 1 (10 items in exact requested order) -->
+            <div class="cred-card pinned-first">
+              <div>
+                <div class="cred-top">
+                  <span class="cred-type">Pinned #1 • Certificate</span>
+                  <span class="cred-order">01 / 10</span>
+                </div>
+                <h3 class="cred-title" style="margin-top:10px;">AI for Finance – Level 1</h3>
+                <div class="cred-issuer">CA Monk</div>
+              </div>
+              <div class="cred-meta">
+                <span>Issued: 25 Nov 2026</span>
+                <span>Certificate ID: QYIEDLG4</span>
+              </div>
+            </div>
+
+            <div class="cred-card">
+              <div>
+                <div class="cred-top">
+                  <span class="cred-type">Certificate</span>
+                  <span class="cred-order">02 / 10</span>
+                </div>
+                <h3 class="cred-title" style="margin-top:10px;">30 Days Power BI Micro Course</h3>
+                <div class="cred-issuer">SkillCourse</div>
+              </div>
+              <div class="cred-meta">
+                <span>Issued: 10 Dec 2026</span>
+                <span>Credential ID: SC-QNEQBCV7TK</span>
+                <a class="cred-link" href="https://edu.skillcourse.in/view-certificate/SC-QNEQBCV7TK" target="_blank" rel="noopener">Verify Credential</a>
+              </div>
+            </div>
+
+            <div class="cred-card badge-item">
+              <div>
+                <div class="cred-top">
+                  <span class="cred-type">CFTE Badge</span>
+                  <span class="cred-order">03 / 10</span>
+                </div>
+                <h3 class="cred-title" style="margin-top:10px;">AI in Finance Masterclass</h3>
+                <div class="cred-issuer">CFTE (Centre for Finance, Technology &amp; Entrepreneurship)</div>
+              </div>
+              <div class="cred-meta">
+                <span>Issued: Apr 2025</span>
+                <span>Format: Digital Badge (Not a Certificate)</span>
+                <a class="cred-link" href="https://www.credential.net/49efe269-eb6c-49a0-a17d-0979ed2fe5c5#acc.P3wZai5O" target="_blank" rel="noopener">View Badge</a>
+              </div>
+            </div>
+
+            <div class="cred-card badge-item">
+              <div>
+                <div class="cred-top">
+                  <span class="cred-type">Udemy Badge</span>
+                  <span class="cred-order">04 / 10</span>
+                </div>
+                <div style="display:flex;align-items:center;gap:8px;margin-top:10px;">
+                  <!-- Custom Udemy-inspired icon -->
+                  <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true">
+                    <polygon points="12,2 4,6.5 4,8.8 12,4.3 20,8.8 20,6.5" fill="#A435F0"/>
+                    <path d="M5 11.5h3v5.2c0 1.8 1.2 2.9 3 2.9s3-1.1 3-2.9v-5.2h3v5.4c0 3.3-2.3 5.4-6 5.4s-6-2.1-6-5.4v-5.4z" fill="#D4AF37"/>
+                  </svg>
+                  <h3 class="cred-title">Power Query &amp; Pivot Tables</h3>
+                </div>
+                <div class="cred-issuer">Udemy</div>
+              </div>
+              <div class="cred-meta">
+                <span>Issued: Mar 2025</span>
+                <span>Skills: Microsoft Power Query, Pivot Tables</span>
+                <span>Custom Udemy Badge</span>
+              </div>
+            </div>
+
+            <div class="cred-card badge-item">
+              <div>
+                <div class="cred-top">
+                  <span class="cred-type">Credential Badge</span>
+                  <span class="cred-order">05 / 10</span>
+                </div>
+                <h3 class="cred-title" style="margin-top:10px;">Financial Analysis: Portfolio, Risks and Strategic Decisions</h3>
+                <div class="cred-issuer">Coursera</div>
+              </div>
+              <div class="cred-meta">
+                <span>Issued: Jan 2025</span>
+                <span>Skill: Financial Analysis</span>
+                <span>Badge (Certificate Not Uploaded)</span>
+              </div>
+            </div>
+
+            <div class="cred-card">
+              <div>
+                <div class="cred-top">
+                  <span class="cred-type">Project Certificate</span>
+                  <span class="cred-order">06 / 10</span>
+                </div>
+                <h3 class="cred-title" style="margin-top:10px;">Introduction to Microsoft Excel</h3>
+                <div class="cred-issuer">Coursera Project Network</div>
+              </div>
+              <div class="cred-meta">
+                <span>Issued: 19 Jan 2025</span>
+                <a class="cred-link" href="https://coursera.org/verify/B9LVFNNR370M" target="_blank" rel="noopener">Verify Certificate</a>
+              </div>
+            </div>
+
+            <div class="cred-card badge-item">
+              <div>
+                <div class="cred-top">
+                  <span class="cred-type">ICAI Training</span>
+                  <span class="cred-order">07 / 10</span>
+                </div>
+                <h3 class="cred-title" style="margin-top:10px;">ICAI Information Technology (IT)</h3>
+                <div class="cred-issuer">The Institute of Chartered Accountants of India</div>
+              </div>
+              <div class="cred-meta">
+                <span>Statutory ICAI Training</span>
+                <span>Placed at End of Gallery</span>
+              </div>
+            </div>
+
+            <div class="cred-card badge-item">
+              <div>
+                <div class="cred-top">
+                  <span class="cred-type">ICAI Training</span>
+                  <span class="cred-order">08 / 10</span>
+                </div>
+                <h3 class="cred-title" style="margin-top:10px;">ICAI Orientation Course (OC)</h3>
+                <div class="cred-issuer">The Institute of Chartered Accountants of India</div>
+              </div>
+              <div class="cred-meta">
+                <span>Statutory ICAI Training</span>
+                <span>Placed at End of Gallery</span>
+              </div>
+            </div>
+
+            <div class="cred-card">
+              <div>
+                <div class="cred-top">
+                  <span class="cred-type">ICAI AICITSS</span>
+                  <span class="cred-order">09 / 10</span>
+                </div>
+                <h3 class="cred-title" style="margin-top:10px;">Management &amp; Communication Skills (MCS)</h3>
+                <div class="cred-issuer">ICAI • Faridabad Branch (NIRC)</div>
+              </div>
+              <div class="cred-meta">
+                <span>Issued: 04 Apr 2026 (14 Mar 2026 – 04 Apr 2026)</span>
+                <span>Cert. No.: FARIDABAD/MCS Course/0003696</span>
+              </div>
+            </div>
+
+            <div class="cred-card">
+              <div>
+                <div class="cred-top">
+                  <span class="cred-type">ICAI AICITSS</span>
+                  <span class="cred-order">10 / 10</span>
+                </div>
+                <h3 class="cred-title" style="margin-top:10px;">Advanced Information Technology (Adv. IT)</h3>
+                <div class="cred-issuer">ICAI • Faridabad Branch (NIRC)</div>
+              </div>
+              <div class="cred-meta">
+                <span>Issued: 27 Apr 2026 (10 Apr 2026 – 27 Apr 2026)</span>
+                <span>Cert. No.: FARIDABAD/AIT/0003885</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <div class="container footer-grid">
+      <div>
+        <div style="color:var(--gold);font-size:1.15rem;">Sneha Hens • CA Futurum</div>
+        <div style="color:var(--text-muted);font-size:0.92rem;">
+          CA Finalist (Nov'26) • Audit, Tax &amp; Finance Automation
+        </div>
+      </div>
+      <div class="footer-links">
+        <a href="https://www.linkedin.com" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.instagram.com" target="_blank" rel="noopener">Instagram</a>
+        <a href="mailto:snehahens81@gmail.com">snehahens81@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Duplicate marquee items once for seamless infinite loop
+    const track = document.getElementById("marqueeTrack");
+    if (track) {
+      const originalCards = Array.from(track.children);
+      originalCards.forEach((card) => {
+        const clone = card.cloneNode(true);
+        clone.setAttribute("aria-hidden", "true");
+        track.appendChild(clone);
+      });
+    }
+
+    // Pause / Resume gallery
+    const toggleBtn = document.getElementById("toggleMarqueeBtn");
+    let isPaused = false;
+    if (toggleBtn && track) {
+      toggleBtn.addEventListener("click", () => {
+        isPaused = !isPaused;
+        track.classList.toggle("paused", isPaused);
+        toggleBtn.textContent = isPaused ? "Resume Gallery" : "Pause Gallery";
+      });
+    }
+
+    // Speed toggle
+    const speedBtn = document.getElementById("speedBtn");
+    const speeds = [
+      { label: "Speed: Normal", duration: "46s" },
+      { label: "Speed: Slow", duration: "75s" },
+      { label: "Speed: Fast", duration: "28s" }
+    ];
+    let speedIndex = 0;
+    if (speedBtn && track) {
+      speedBtn.addEventListener("click", () => {
+        speedIndex = (speedIndex + 1) % speeds.length;
+        track.style.setProperty("--scroll-speed", speeds[speedIndex].duration);
+        speedBtn.textContent = speeds[speedIndex].label;
+      });
+    }
+
+    // Category filter buttons
+    const filterButtons = document.querySelectorAll(".filter-btn");
+    const projectCards = document.querySelectorAll(".project-card");
+
+    filterButtons.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        filterButtons.forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+
+        const selected = btn.getAttribute("data-filter");
+        projectCards.forEach((card) => {
+          const categories = card.getAttribute("data-category") || "";
+          if (selected === "all" || categories.includes(selected)) {
+            card.style.display = "flex";
+          } else {
+            card.style.display = "none";
+          }
+        });
+      });
+    });
+  </script>
+</body>
+</html>
